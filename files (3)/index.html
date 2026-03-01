@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoTech Club — Université de Sétif 1</title>
+  <meta name="description" content="EcoTech Club is an official student club at Université Ferhat Abbas Sétif 1, bridging environmental science and cutting-edge technology."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="config.js"></script>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     UNIVERSITY TOP BAR
+════════════════════════════════════════════ -->
+<div class="uni-bar">
+  <div class="uni-bar-inner">
+    <div class="uni-bar-left">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5"/></svg>
+      Université Ferhat Abbas Sétif 1 — Club Officiel Étudiant
+    </div>
+    <div class="uni-bar-right">
+      <a href="mailto:contact@clubecotech.dz">contact@clubecotech.dz</a>
+      <span class="uni-sep">|</span>
+      <span>Sétif, Algérie</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-logo">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="19" stroke="#5eead4" stroke-width="1.5"/>
+          <path d="M20 8C14 12 10 17 10 20C10 26 14 30 20 32C26 30 30 26 30 20C30 17 26 12 20 8Z" stroke="#5eead4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 8V32" stroke="#5eead4" stroke-width="1" stroke-dasharray="2 3"/>
+          <circle cx="20" cy="20" r="4" stroke="#5eead4" stroke-width="1.5"/>
+          <path d="M10 20H30" stroke="#5eead4" stroke-width="1" stroke-dasharray="2 3"/>
+        </svg>
+      </div>
+      <div class="nav-brand-text">
+        <span class="brand-name">EcoTech Club</span>
+        <span class="brand-sub">Sétif 1 University</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="team.html">Team</a></li>
+    </ul>
+    <a href="join.html" class="nav-cta">Join Us</a>
+    <button class="nav-hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html">Home</a>
+  <a href="departments.html">Departments</a>
+  <a href="events.html">Events</a>
+  <a href="team.html">Team</a>
+  <a href="join.html" class="mobile-cta">Join Us</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-img-wrap">
+    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1800&auto=format&fit=crop&q=80" alt="Forest technology" class="hero-bg-img"/>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-left reveal-left">
+      <span class="eyebrow" data-config="home.hero.eyebrow">ECO · TECH · INNOVATION</span>
+      <h1 data-config="home.hero.title">Building<br>tomorrow's<br><span class="teal">green</span><br>future</h1>
+      <p class="hero-desc" data-config="home.hero.description">Join a vibrant movement at the intersection of technology and sustainability. Together, we're reimagining what's possible for our planet—one innovation at a time.</p>
+      <div class="hero-badges">
+        <span class="badge"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg>Eco · Tech · Innovation</span>
+        <span class="badge"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>Future-focused solutions</span>
+        <span class="badge"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>Collaborate for impact</span>
+      </div>
+      <div class="hero-btns">
+        <a href="join.html" class="btn-primary" data-config="home.hero.primaryCTA.label">Join us</a>
+        <a href="#about" class="btn-secondary" data-config="home.hero.secondaryCTA.label">Discover more</a>
+      </div>
+    </div>
+    <div class="hero-right reveal-right">
+      <div class="hero-img-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&auto=format&fit=crop&q=80" alt="Technology circuit" data-config="home.hero.cardImage"/>
+        <div class="hero-img-badge">
+          <span class="pulse-dot"></span>
+          <span data-config="home.hero.memberCount">120+ Active Members</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT / WHO WE ARE
+════════════════════════════════════════════ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-label reveal" data-config="home.about.label">01 — Who We Are</div>
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <h2 data-config="home.about.title">More than a club.<br>A <span class="teal">movement.</span></h2>
+        <p data-config="home.about.description1">EcoTech Club is an official student-led organization at Université Ferhat Abbas Sétif 1, dedicated to harnessing the power of technology in service of environmental sustainability.</p>
+        <p data-config="home.about.description2">We bring together passionate students from engineering, computer science, biology, and design to collaborate on real-world environmental challenges — from AI-powered climate monitoring to robotics for precision agriculture.</p>
+        <div class="about-stats">
+          <div class="astat"><span class="astat-num" data-target="120" data-suffix="+">0+</span><span class="astat-lbl">Members</span></div>
+          <div class="astat"><span class="astat-num" data-target="35">0</span><span class="astat-lbl">Events</span></div>
+          <div class="astat"><span class="astat-num" data-target="2">0</span><span class="astat-lbl">Years Active</span></div>
+        </div>
+      </div>
+      <div class="about-images reveal-right">
+        <div class="img-bento">
+          <div class="img-bento-large">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700&auto=format&fit=crop&q=80" alt="Students collaborating"/>
+            <div class="img-caption">Members at GreenAI Hackathon 2025</div>
+          </div>
+          <div class="img-bento-small">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&auto=format&fit=crop&q=80" alt="Lab research"/>
+          </div>
+          <div class="img-bento-small">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=400&auto=format&fit=crop&q=80" alt="Wind turbines"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PILLARS / VALUES — image bento style
+════════════════════════════════════════════ -->
+<section class="section section-dark" id="pillars">
+  <div class="container">
+    <div class="section-label reveal">02 — Our Pillars</div>
+    <div class="pillars-header reveal">
+      <h2>Our pillars,<br>your impact</h2>
+      <p>Meet the four core values that shape our club — where tech, sustainability, and community come together to spark real change.</p>
+    </div>
+    <div class="pillars-bento reveal">
+      <div class="pillar-card pillar-text-card">
+        <h3>Tech for good</h3>
+        <p>We blend nature and innovation, creating solutions that make a difference for people and the planet.</p>
+      </div>
+      <div class="pillar-card pillar-text-card">
+        <h3>Planet-first mindset</h3>
+        <p>Every step we take is guided by eco-conscious choices, ensuring our actions help build a greener world.</p>
+      </div>
+      <div class="pillar-card pillar-img-card">
+        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&auto=format&fit=crop&q=80" alt="Robotics arm"/>
+        <div class="pillar-img-label">Robotics for the planet</div>
+      </div>
+      <div class="pillar-card pillar-img-card">
+        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600&auto=format&fit=crop&q=80" alt="Data dashboard"/>
+        <div class="pillar-img-label">Data-driven sustainability</div>
+      </div>
+      <div class="pillar-card pillar-text-card pillar-wide">
+        <h3>Open collaboration</h3>
+        <p>We believe the best ideas emerge from diverse minds. Every student, every skill, every background is an asset to our mission.</p>
+      </div>
+      <div class="pillar-card pillar-text-card">
+        <h3>Measurable impact</h3>
+        <p>From campus clean-ups to national hackathons, we track the real difference we make in our communities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     VISION & MISSION
+════════════════════════════════════════════ -->
+<section class="section" id="vision">
+  <div class="container">
+    <div class="section-label reveal">03 — Vision & Mission</div>
+    <div class="vm-grid">
+      <div class="vm-img reveal-left">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=700&auto=format&fit=crop&q=80" alt="Solar panels and technology"/>
+        <div class="vm-img-overlay">
+          <div class="vm-quote">"Innovation and ecology are not opposites — they are partners."</div>
+        </div>
+      </div>
+      <div class="vm-cards reveal-right">
+        <div class="vm-card">
+          <div class="vm-card-num">01</div>
+          <h3>Our Vision</h3>
+          <p>To become the leading eco-technology student club in Algeria, inspiring a generation of innovators who develop scalable, sustainable solutions for pressing environmental challenges — locally and globally.</p>
+        </div>
+        <div class="vm-card vm-card-accent">
+          <div class="vm-card-num">02</div>
+          <h3>Our Mission</h3>
+          <p>To educate, connect, and empower students through hands-on projects, collaborative workshops, and community initiatives that bridge the gap between technology and environmental responsibility.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     WHAT'S NEW / LATEST
+════════════════════════════════════════════ -->
+<section class="section section-dark" id="news">
+  <div class="container">
+    <div class="news-top reveal">
+      <div>
+        <div class="section-label">What's New</div>
+        <h2>Fresh ideas.<br>Real impact.</h2>
+        <p class="news-sub">Explore the latest stories, events, and breakthroughs from our community. See how technology and sustainability come together to shape a brighter, greener tomorrow.</p>
+      </div>
+      <div class="news-tabs">
+        <button class="ntab active" data-filter="all">All</button>
+        <button class="ntab" data-filter="news">News</button>
+        <button class="ntab" data-filter="events">Events</button>
+        <button class="ntab" data-filter="stories">Stories</button>
+      </div>
+    </div>
+    <div class="news-grid reveal">
+      <div class="news-card" data-cat="news">
+        <div class="news-card-img"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&auto=format&fit=crop&q=80" alt="Team meeting" loading="lazy"/></div>
+        <div class="news-card-body">
+          <span class="news-tag">ANNOUNCEMENT</span>
+          <h4>Breakthroughs in green tech</h4>
+          <p>Discover how new eco-tech is transforming our world — one innovation at a time.</p>
+          <div class="news-meta">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&auto=format&fit=crop&q=80" alt="Author" class="news-avatar" loading="lazy"/>
+            <div><strong>Yaakoub Bouhoun</strong><br><small>March 12, 2026</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="news-card" data-cat="events">
+        <div class="news-card-img"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=400&auto=format&fit=crop&q=80" alt="Wind turbine" loading="lazy"/></div>
+        <div class="news-card-body">
+          <span class="news-tag">EVENT</span>
+          <h4>Next club gathering</h4>
+          <p>Connect with fellow members and get hands-on with eco-tech at our upcoming event.</p>
+          <div class="news-meta">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=40&h=40&auto=format&fit=crop&q=80" alt="Author" class="news-avatar" loading="lazy"/>
+            <div><strong>Sara Benali</strong><br><small>March 10, 2026</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="news-card" data-cat="stories">
+        <div class="news-card-img"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=400&auto=format&fit=crop&q=80" alt="Drone" loading="lazy"/></div>
+        <div class="news-card-body">
+          <span class="news-tag">SPOTLIGHT</span>
+          <h4>Project in focus</h4>
+          <p>See how members are making a difference with creative, sustainable solutions across campus.</p>
+          <div class="news-meta">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=40&h=40&auto=format&fit=crop&q=80" alt="Author" class="news-avatar" loading="lazy"/>
+            <div><strong>Amine Khaled</strong><br><small>March 5, 2026</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="news-card" data-cat="news">
+        <div class="news-card-img"><img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=400&auto=format&fit=crop&q=80" alt="Solar energy" loading="lazy"/></div>
+        <div class="news-card-body">
+          <span class="news-tag">UPDATE</span>
+          <h4>New partnership</h4>
+          <p>We're joining forces with local innovators to grow our green mission and expand our reach.</p>
+          <div class="news-meta">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=40&h=40&auto=format&fit=crop&q=80" alt="Author" class="news-avatar" loading="lazy"/>
+            <div><strong>Lina Mansouri</strong><br><small>Feb 28, 2026</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MEMBER STORIES
+════════════════════════════════════════════ -->
+<section class="section" id="stories">
+  <div class="container">
+    <div class="section-label reveal">Member Stories & Experiences</div>
+    <div class="stories-header reveal">
+      <h2>Real voices.<br>Real impact.</h2>
+    </div>
+    <div class="stories-grid reveal">
+      <div class="story-card">
+        <p class="story-quote">"I've never felt more empowered to create change. The support and energy here make every step forward feel possible."</p>
+        <div class="story-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&auto=format&fit=crop&q=80" alt="Skyler" loading="lazy"/>
+          <div><strong>Skyler Monroe</strong><br><small>Sustainability Coordinator, EcoTech Club</small></div>
+        </div>
+      </div>
+      <div class="story-card">
+        <p class="story-quote">"Here, innovation and nature truly connect. Every gathering sparks new ideas and friendships that last."</p>
+        <div class="story-author">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=60&h=60&auto=format&fit=crop&q=80" alt="Drew" loading="lazy"/>
+          <div><strong>Drew Sinclair</strong><br><small>AI Specialist, EcoTech Club</small></div>
+        </div>
+      </div>
+      <div class="story-card">
+        <p class="story-quote">"This community helped me grow, learn, and connect with people who care about making a real difference."</p>
+        <div class="story-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&auto=format&fit=crop&q=80" alt="Harper" loading="lazy"/>
+          <div><strong>Harper Lin</strong><br><small>Robotics Innovator, EcoTech Club</small></div>
+        </div>
+      </div>
+      <div class="story-card">
+        <p class="story-quote">"I've found encouragement and inspiration at every turn. It's a place where everyone's passion fuels the next breakthrough."</p>
+        <div class="story-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&auto=format&fit=crop&q=80" alt="Jordan" loading="lazy"/>
+          <div><strong>Jordan Riley</strong><br><small>Web Dev Lead, EcoTech Club</small></div>
+        </div>
+      </div>
+      <div class="story-card">
+        <p class="story-quote">"Every project feels purposeful. Collaborating with others who share my drive makes every challenge worthwhile."</p>
+        <div class="story-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&auto=format&fit=crop&q=80" alt="Taylor" loading="lazy"/>
+          <div><strong>Taylor Quinn</strong><br><small>Research Member, EcoTech Club</small></div>
+        </div>
+      </div>
+      <div class="story-card">
+        <p class="story-quote">"Being part of this club gave me the confidence to lead and make a real impact. I'm proud of what we build together."</p>
+        <div class="story-author">
+          <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=60&h=60&auto=format&fit=crop&q=80" alt="Alex" loading="lazy"/>
+          <div><strong>Alex Kim</strong><br><small>Events Coordinator, EcoTech Club</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════════ -->
+<section class="cta-banner">
+  <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600&auto=format&fit=crop&q=80" alt="Forest" class="cta-bg"/>
+  <div class="cta-overlay"></div>
+  <div class="cta-content reveal">
+    <span class="eyebrow">Become a Member</span>
+    <h2>Ready to make<br>a difference?</h2>
+    <p>Applications are open. Join over 120 students shaping the future of eco-technology at Sétif 1 University.</p>
+    <a href="join.html" class="btn-primary">Apply Now →</a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 40 40" fill="none" width="36" height="36"><circle cx="20" cy="20" r="19" stroke="#5eead4" stroke-width="1.5"/><path d="M20 8C14 12 10 17 10 20C10 26 14 30 20 32C26 30 30 26 30 20C30 17 26 12 20 8Z" stroke="#5eead4" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="4" stroke="#5eead4" stroke-width="1.5"/></svg>
+            <div>
+              <div class="footer-brand-name">EcoTech Club</div>
+              <div class="footer-brand-sub">Université Ferhat Abbas Sétif 1</div>
+            </div>
+          </div>
+          <p class="footer-desc">An official student club at the intersection of environmental science and cutting-edge technology — building solutions for a sustainable future, one project at a time.</p>
+          <div class="footer-socials">
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="join.html">Join Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Departments</h4>
+          <ul>
+            <li><a href="departments.html">Artificial Intelligence</a></li>
+            <li><a href="departments.html">Robotics</a></li>
+            <li><a href="departments.html">Web Development</a></li>
+            <li><a href="departments.html">Sustainability Research</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:contact@clubecotech.dz">contact@clubecotech.dz</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Campus Universitaire, Sétif 19000, Algérie</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-inner">
+        <span>© 2026 EcoTech Club — Université Ferhat Abbas Sétif 1. All rights reserved.</span>
+        <span>Created with <span class="heart">♥</span> by <strong>YAAKOUB BOUHOUN</strong></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
